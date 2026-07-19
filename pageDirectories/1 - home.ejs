@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" type="text/css" href="/crossFile/crossFile.css">
+  <link rel="stylesheet" type="text/css" href="/home/style.css">
+
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="description" content="Sivad Cleaning Services delivers spotless results in Edmonton, AB, T6J 5K7. Write a review of our professional house cleaning services today!">
+  <meta name="keywords" content="House cleaning, Professional cleaning services, Spotless cleaning, Edmonton cleaning company, Residential cleaning, Deep cleaning, Home cleaning services, Maid service, Eco-friendly cleaning, Local cleaning company, Experienced cleaners, Affordable cleaning services, Customized cleaning plans, Reliable cleaners">
+   
+  
+  <title>House Cleaning Services in Edmonton, AB - Sivad Cleaning</title>
+
+  <!-- Font Awesome Latest Version -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" crossorigin="anonymous">
+
+  
+
+  <!-- Cookies -->
+  <div class="cookiesCard">
+    <p>We use cookies purely for analytics which in turn improves your experience. By accessing this website, you agree to our <u onclick="openPolicies()">Privacy Policy</u>
+    </p>
+    <span onclick="acceptedTerms()" class="cd-opt-in-btn">I Agree</span>
+  </div>
+ 
+  <!-- Header + Navbar -->
+  <%- include('crossFileElements/header') %>
+  
+
+  <!-- Attention grabber -->
+  <section class="attentionGrabber">
+    <p class="phaseInElements"><a class="callBtn" href="tel:(587) 822-9000" title="(587) 822-9000">GET A FREE ESTIMATE: (587) 822-9000</a></p>
+    <p class="phaseInElements experienceBlock"><a class="callBtn" href="/testimonials">6+ YEARS OF EXPERIENCE</a></p>
+    <p class="phaseInElements"><img class="certifiedBadge" src="pictures/badge1.svg" alt="Sivad Cleaning Services Certified Top Quality badge"></p>
+    <canvas id="particlesHeader"></canvas>
+  </section>
+
+
+
+</head>
+<body>
+
+  <div class="popupContent">
+    <p class="popupText"></p>
+  </div>
+  
+
+  <!-- ToS -->
+  <div class="cookiesCard">
+    <p>We use cookies purely for analytics which in turn improves your experience. By accessing this website, you agree to our <u onclick="openPolicies()">Privacy Policy</u>
+    </p>
+    <span onclick="acceptedTerms()" class="cd-opt-in-btn">I Agree</span>
+  </div>
+
+  <div class="outerContainerTerms" id="termsPage">
+
+    <div id="privacy-policy" style="display: none;width: 80%;">
+      <h2><strong>Google Analytics</strong></h2>
+      <hr style="margin-left: 0; width: 50%;">
+      <p>We use Google Analytics to analyze traffic and improve your user experience. Google Analytics uses cookies to collect standard internet log information and visitor behavior information anonymously. This information is then used to track visitor's use of the website and to compile statistical reports on website activity.</p>
+
+      <p>The data obtained through Google Analytics is used solely for the purpose of understanding website usage and optimizing our content. It does not personally identify any individual and is not linked to any other information we store about you.</p>
+
+      <p>By using this website, you consent to the processing of data about you by Google Analytics in the manner described in <a href="https://policies.google.com/privacy" target="_blank" style="color: yellow">Google's Privacy Policy</a> and for the purposes set out above. <br>(You can always opt-out of Google Analytics by simply pressing the [TURN OFF GOOGLE ANALYTICS] below)</p>
+
+      <p>For further details on how Google handles user data, refer to <a href="https://policies.google.com/privacy" target="_blank" style="color: yellow">Google's Privacy Policy</a>.</p>
+      <hr style="margin-left: 0; width: 50%;">
+      <button class="termsBtns" onclick="googleAnalyticsPageBack();">
+        <span>Back</span>
+      </button>
+      <button class="termsBtns disableBtn" onclick="turnOffGA()">
+        <span id='TOGA'>Turn Off Google Analytics</span>
+      </button>
+      <br><br>
+      <b id="TOGA-Status">Google Analytics: ON</b>
+    </div>
+
+    <div class="containerTerms" id="termsAndConditions">
+      <h2>Privacy Policy</h2>
+      <hr class="horizontal-line">
+      <p>This Privacy Policy outlines how ("we," "us," or "our") collects, utilizes, and safeguards information acquired from users accessing this website. By accessing this website, you agree to the following terms outlined in this Privacy Policy.</p>
+
+      <p><strong>&gt; Information Collection:</strong><br>
+      <ul>
+        <li>Google Analytics: We use Google Analytics to better understand how you engage with our website. Discover more about <a style="color:lightblue" href="https://policies.google.com/privacy">what data is being collected here</a>. <br>(You can choose to disable Google Analytics tracking <b style="color:yellow" onclick="googleAnalyticsPage()">here</b>, in your browser settings, or through opt-out tools provided by Google)</li>
+        <li>Your Email & Name: Your email is required when you submitting a form, this is to better communicate with you towards resolving potential issues. We do not require phone number, address, or any other personal information when you contact us.</li>
+      </ul>
+      </p>
+
+      <p><strong>&gt; Information Use and Sharing:</strong><br>
+      <ul>
+        <li>Purpose: The collected information is used to enhance user experience and analyze website performance. We do not sell, trade, or rent user information to third parties without explicit consent, except as required by law or to trusted service providers assisting in our website operations. These third parties are contractually obligated to maintain data confidentiality and security.</li>
+      </ul>
+      </p>
+
+      <p><strong>&gt; Your Choices:</strong><br>
+      <ul>
+        <li>Google Analytics: Users can control Google Analytics tracking <b style="color:yellow" onclick="googleAnalyticsPage()">here</b>.</li>
+      </ul>
+      </p>
+
+      <p><strong>&gt; Privacy of Minors:</strong><br>
+      <ul>
+        <li>We do not knowingly collect personal information from minors without parental consent. If you believe a minor has provided us with personal information, please contact us for its prompt removal.</li>
+      </ul>
+      </p>
+
+      <p><strong>&gt; Changes to this Privacy Policy:</strong><br>
+      <ul>
+        <li>We reserve the right to update or modify this Privacy Policy at any time. If any changes are made to these terms, you'll be prompted again to accept the new terms.</li>
+      </ul>
+      </p>
+
+      <p><strong>&gt; Contact Information:</strong><br>
+      <ul>
+        <li>For inquiries or concerns regarding our Privacy Policy, please contact us through the contact form provided or at <a style="color: #fff;" title="(587) 822-9000" href="tel:(587) 822-9000">(587) 822-9000</a>.</li>
+      </ul>
+      </p>
+
+      <p><strong>&gt; Governing Law:</strong><br>
+      <ul>
+        <li>These terms and conditions shall be governed by and construed in accordance with applicable laws, industry standards, and principles of international commerce, without regard to conflict of law principles. Any disputes relating to these terms and conditions shall be subject to arbitration/mediation, with each party responsible for their own costs. Users agree to comply with the laws of their respective jurisdictions when accessing our websites.</li>
+      </ul>
+      </p>
+      <br>
+      <button class="termsBtns" onclick="acceptedTerms()">I Agree To The Above Terms</button>
+    </div>
+  </div>
+
+
+
+
+
+  <!-- Home Page Content -->
+  <section class="home">
+    <h1 class="homeTitle phaseInElements rightSide">Cleaning Service for Homes and Businesses</h1>
+    <p class="homeIntro phaseInElements leftSide">
+      Everyone loves returning to a pristine and inviting space that promotes rest 
+      and rejuvenation. Instead of sacrificing your precious leisure time to tackle 
+      cleaning tasks, reach out to
+      <a title="Read more about Sivad Cleaning Services" href="/about">Sivad Cleaning Services</a>!
+      Our proficient team is equipped to manage any project, 
+      ranging from daily tidying up to a thorough construction cleanup. 
+      Operating in Edmonton, AB, we eagerly provide our services for both commercial 
+      and residential properties!
+    </p>
+    <h2 class="homeServices phaseInElements opacityOnly"><strong>What We Offer</strong></h2>
+    <div class="homeOffers">
+      <div class="homeOffer phaseInElements">
+        <h3>Residential Cleaning</h3>
+        <img src="pictures/Residential-Cleaning.webp" alt="Sivad Cleaning Services Option: Residential Cleaning" loading="lazy">
+        <p><i class="fa-solid fa-hand-pointer"></i></p>
+      </div>
+      <div class="homeOffer phaseInElements">
+        <h3>Commercial Cleaning</h3>
+        <img src="pictures/Commercial-Cleaning.webp" alt="Sivad Cleaning Services Option: Commercial Cleaning" loading="lazy">
+        <p><i class="fa-solid fa-hand-pointer"></i></p>
+      </div>
+      <div class="homeOffer phaseInElements">
+        <h3>Post-Construction Cleaning</h3>
+        <img src="pictures/Post-Construction-Cleaning.webp" alt="Sivad Cleaning Services Option: Post-Construction Cleaning" loading="lazy">
+        <p><i class="fa-solid fa-hand-pointer"></i></p>
+      </div>
+      <div class="homeOffer phaseInElements">
+        <h3>Move-In Cleaning</h3>
+        <img src="pictures/Move-In-Cleaning.webp" alt="Sivad Cleaning Services Option: Move-In Cleaning" loading="lazy">
+        <p><i class="fa-solid fa-hand-pointer"></i></p>
+      </div>
+      <div class="homeOffer phaseInElements">
+        <h3>Move-Out Cleaning</h3>
+        <img src="pictures/Move-Out-Cleaning.webp" alt="Sivad Cleaning Services Option: Move-Out Cleaning" loading="lazy">
+        <p><i class="fa-solid fa-hand-pointer"></i></p>
+      </div>
+      <div class="homeOffer phaseInElements">
+        <h3>Duct Cleaning</h3>
+        <img src="pictures/Duct-Cleaning.webp" alt="Sivad Cleaning Services Option: Duct Cleaning" loading="lazy">
+        <p><i class="fa-solid fa-hand-pointer"></i></p>
+      </div>
+      <div class="homeOffer phaseInElements lastOffer">
+        <h3>Carpet Cleaning</h3>
+        <img src="pictures/Carpet-Cleaning.webp" alt="Sivad Cleaning Services Option: Carpet Cleaning" loading="lazy">
+        <p><i class="fa-solid fa-hand-pointer"></i></p>
+      </div>
+    </div>
+    <br>
+    <h3 class="phaseInElements leftSide">Reliable Cleaning Solutions</h3>
+    <p class="phaseInElements expandedInfoDesc">Take advantage of our cost-effective cleaning services, whether you need one-time help or long-term support. It’s no secret that people prefer not to spend their cherished free time on routine cleaning duties. That’s precisely why we’re delighted to take on the tasks our clients wish to pass along, allowing them the opportunity to focus on essential or enjoyable activities. Our meticulous cleaning solutions contribute to maintaining hygienic and pleasant environments that enhance one’s quality of life. Reach out to the experts at Sivad Cleaning Services and communicate your requirements and expectations; we’ll deliver fully personalized services that cater to your needs.</p>
+    <br>
+    <h3 class="phaseInElements leftSide">What You Can Expect</h3>
+    <p class="phaseInElements expandedInfoDesc">Our unwavering commitment lies in delivering impeccable cleaning services consistently. To accomplish this objective, we’ve invested in specialized equipment and supplies designed for spotless results. We devise an organized, customized plan catering to clients’ preferences and individual property needs. We consider our job complete when clients express satisfaction with the outcomes!</p>
+    <br>
+    <h3 class="phaseInElements leftSide">Serving Nearby Areas</h3>
+    <p class="phaseInElements expandedInfoDesc">Regain control over your everyday responsibilities with our adaptable cleaning solutions! While based in Edmonton, AB, we proudly extend our services to residential and commercial customers throughout neighboring locations:</p>
+    <ul>
+      <li class="phaseInElements">Edmonton, AB</li>
+      <li class="phaseInElements">Beaumont, AB</li>
+      <li class="phaseInElements">Leduc, AB</li>
+      <li class="phaseInElements">Sherwood Park, AB</li>
+      <li class="phaseInElements">St. Albert, AB</li>
+    </ul>
+    <br>
+    <p class="phaseInElements">Schedule an appointment with Sivad Cleaning Services at your convenience and experience the remarkable benefits of our dependable cleaning expertise. We guarantee exceptional service and impressive outcomes for clients across Edmonton, AB. 
+      <a href="/contact">Get in touch with us today!</a>
+    </p>
+    <p class="galleryBtn phaseInElements">
+      <a class="homeToGallery" href="/gallery">Gallery Page</a>
+    </p>
+    
+  </section>
+
+  
+  <!-- Contact Form + Services -->
+  <div id="homeContactForm">
+    <div class="formContent">
+      <div class="formServices">
+        <h3 class="phaseInElements">
+          <strong>Sivad Cleaning Services</strong>
+          <p>Edmonton, AB T6J 5K7</p>
+          <p>Phone: (587) 822-9000</p>
+        </h3>
+        <br>
+        <ul>
+          <li class="phaseInElements serviceOptions"><i class="fas fa-check"></i>Residential Cleaning</li>
+          <li class="phaseInElements serviceOptions"><i class="fas fa-check"></i>Commercial Cleaning</li>
+          <li class="phaseInElements serviceOptions"><i class="fas fa-check"></i>Post-Construction Cleaning</li>
+          <li class="phaseInElements serviceOptions"><i class="fas fa-check"></i>Move-In Cleaning</li>
+          <li class="phaseInElements serviceOptions"><i class="fas fa-check"></i>Move-Out Cleaning</li>
+          <li class="phaseInElements serviceOptions"><i class="fas fa-check"></i>Duct Cleaning</li>
+          <li class="phaseInElements serviceOptions"><i class="fas fa-check"></i>Carpet Cleaning</li>
+        </ul>
+      </div>
+      <form id="contactForm" class="freeEstimateForm phaseInElements rightSide">
+        <h2>Get a Free Estimate</h2>
+        <input id="name" type="text" placeholder="Name" name="name" required>
+        <input id="phone" type="text" placeholder="Phone Number (Optional)" name="phone">
+        <input id="email" type="email" placeholder="E-mail" name="email" required>
+        <textarea id="message" cols="30" rows="5" placeholder="Your Messages (5 Characters Minimum)" name="message" required></textarea>
+        <!-- reCaptcha -->
+        <!-- Dynamically added -->
+      </form>
+    </div>
+  </div>
+
+  
+  <%- include('crossFileElements/footer') %>
+
+    <a class="carbonEmission phaseInElements rightSide" href="https://www.websitecarbon.com/">
+      <section class="ratingDesc">This is cleaner than <span style="color: rgb(77, 168, 16);">71%</span> of all web pages globally.</section>
+      <aside class="rating">Grading: <span style="color: rgb(163, 255, 102); text-shadow: -0.75px -0.75px 0 black, 0.75px -0.75px 0 black, -0.75px 0.75px 0 black, 0.75px 0.75px 0 black;">B</span></aside>
+      <aside class="ratingStat"><span style="color: rgb(163, 255, 102); text-shadow: -0.75px -0.75px 0 black, 0.75px -0.75px 0 black, -0.75px 0.75px 0 black, 0.75px 0.75px 0 black; background-color: #c7c7c7; padding: 5px; border-radius: 10px; border-left: 4px solid rgb(1, 182, 113);">0.26g</span> of CO2 per view.</aside>
+    </a>
+
+    
+  <!-- Review Button -->
+  <div class="reviewGlobalBtn" onclick="window.open('https://g.page/r/CXFSUIZYbu8iEBM/review', '_blank')">
+    <img src="/pictures/logo-google.png" alt="Sivad Cleaning Services google review logo">
+    <p class="reviewText"></p>
+  </div>
+
+  
+  <%- include('crossFileElements/chatbot') %>
+
+    
+  <!-- Scripts -->
+  <script src="/home/script.js" defer></script>
+  <script src="/crossFile/crossFile.js" defer></script>
+</body>
+</html>

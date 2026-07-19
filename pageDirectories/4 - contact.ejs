@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" type="text/css" href="/crossFile/crossFile.css">
+  <link rel="stylesheet" type="text/css" href="/contact/style.css">
+
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+  <script src="https://www.google.com/recaptcha/api.js?render=6Le7gJQpAAAAAIOTBQ4weQTTX7_FrHujDJCs944P">
+</script>
+
+  <!-- Font Awesome Latest Version -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" crossorigin="anonymous">
+
+  
+  <title>Contact Sivad's House Cleaning Services in Edmonton, AB - Sivad Cleaning</title>
+
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="description" content="Sivad Cleaning Services delivers spotless results in Edmonton, AB, T6J 5K7. Write a review of our professional house cleaning services today!">
+  <meta name="keywords" content="Contact House cleaning, Contact Professional cleaning services, Contact Spotless cleaning, Contact Edmonton cleaning company, Contact Residential cleaning, Contact Deep cleaning, Contact Home cleaning services, Contact Maid service, Contact Eco-friendly cleaning, Contact Local cleaning company, Contact Experienced cleaners, Contact Affordable cleaning services, Contact Customized cleaning plans, Contact Reliable cleaners">
+</head>
+<body>
+
+  <div class="popupContent">
+    <p class="popupText"></p>
+  </div>
+
+  
+  <!-- Header + Navbar -->
+  <%- include('crossFileElements/header') %>
+
+  <!-- Article -->
+  <div class="main">
+    <!-- Article -->
+    <article class="article">
+      <h1 class="phaseInElements leftSide">Reach Out to Capable Cleaners</h1>
+      <p class="contactDescription phaseInElements leftSide">
+        Enjoy exceptional, yet 
+        <a href="/">affordable move-out cleaning services</a> 
+        and other amazing offers by booking an appointment with Sivad Cleaning Services at a date and time that works best for you. We truly value each interaction and promptly address our clients’ concerns. Customized solutions are always accessible. Proudly catering to both commercial and residential customers in Edmonton, AB, do not hesitate to reach out to us today!
+      </p>
+      <h3 class="phaseInElements opacityOnly">
+        <strong>Sivad Cleaning Services</strong>
+        <p>Edmonton, AB T6J 5K7</p>
+        <p>Phone: (587) 822-9000</p>
+      </h3>
+      <br><br>
+
+      <!-- Contact Form -->
+      <form class="contactForm" id="contactForm" action="">
+
+        <div class="contactGrid">
+
+          <table>
+            <tr class="contactTitle">
+              <td colspan="3"><h2 class="contactLeftTitle phaseInElements">INFO</h2></td>
+              <td colspan="3"><h2 class="contactRightTitle phaseInElements">CONTACT</h2></td>
+            </tr>
+
+            <tr class="contactProfile">
+              <td colspan="2"><input id="name" class="contactName phaseInElements" type="text" placeholder="Name" name="name" autocomplete="off" required></td>
+              <td colspan="2"><input id="email" class="contactEmail phaseInElements" type="email" placeholder="E-mail" name="email" autocomplete="off" required></td>
+              <td colspan="2"><input id="phone" class="contactPhone phaseInElements" type="text" placeholder="Phone Number (Optional)" name="phone" autocomplete="off"></td>
+            </tr>
+
+            <tr class="contactMessage">
+              <td colspan="6"><input id="message" class="contactMsg phaseInElements" cols="30" rows="5" placeholder="Your Messages" name="message" autocomplete="off" required></input></td>
+            </tr>
+          </table>
+        </div>
+        
+        
+        <div class="messageSubmit">
+          <div class="gridSpacing">
+            
+          </div>
+          
+          <div class="g-recaptcha phaseInElements rightSide" data-sitekey="6Le7gJQpAAAAAIOTBQ4weQTTX7_FrHujDJCs944P"></div>
+
+          <div class="gridSpacing">
+
+          </div>
+
+          <div class="gridSpacing">
+
+          </div>
+          
+          <button class="submitBtn phaseInElements leftSide" id="submitButton" onclick="onSubmit(event)">Submit</button>
+        </div>
+      </form>
+      <!-- <form class="contactForm" id="contactForm" action="">
+        <div class="formContent">
+          <h1 class="contactTitle">Contact Form</h1>
+          <div class="contactInputs">
+            <label>First Name</label>
+            <input class="contactInput" type="text">
+            <label>Last Name</label>
+            <input class="contactInput" type="text">
+          </div>
+          <div class="contactInputs">
+            <label>Phone Number (Optional)</label>
+            <input class="contactInput" type="phone">
+          </div>
+          <div class="contactInputs">
+            <label>Email</label>
+            <input class="contactInput" type="email">
+          </div>
+          <div class="contactInputs">
+            <label>Subject</label>
+            <input class="contactInput" type="text">
+          </div>
+          <div class="contactInputs">
+            <label>Message</label>
+            <input class="contactInput" type="text">
+          </div>
+        </div>
+      </form>
+    </article>
+
+    <!-- Services -->
+    <div class="services" onclick="window.location.href='/services'" style="cursor: pointer;">
+      <h2>Services List</h2>
+      <hr class="servicesHr">
+      <ul>
+        <li class="phaseInElements serviceOptions">Residential Cleaning</li>
+        <li class="phaseInElements serviceOptions">Commercial Cleaning</li>
+        <li class="phaseInElements serviceOptions">Post-Construction Cleaning</li>
+        <li class="phaseInElements serviceOptions">Move-In Cleaning</li>
+        <li class="phaseInElements serviceOptions">Move-Out Cleaning</li>
+        <li class="phaseInElements serviceOptions">Duct Cleaning</li>
+        <li class="phaseInElements serviceOptions">Carpet Cleaning</li>
+      </ul>
+    </div>
+  </div>
+
+    
+  <%- include('crossFileElements/footer') %>
+    
+
+  <!-- Review us btn -->
+  <div class="reviewGlobalBtn" onclick="window.open('https://g.page/r/CXFSUIZYbu8iEBM/review', '_blank')">
+    <img src="/pictures/logo-google.png" alt="Sivad Cleaning Services google review logo">
+
+    <p class="reviewText"></p>
+  </div>
+
+
+  <%- include('crossFileElements/chatbot') %>
+
+  <script src="/contact/script.js"></script>
+  <script src="/crossFile/crossFile.js"></script>
+</html>

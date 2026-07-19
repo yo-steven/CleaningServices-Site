@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <meta name="description" content="<%= description %>">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/pictures/SivadCleaningLogo.webp">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <!-- CSS Files -->
+  <link rel="stylesheet" href="/crossFile.css">
+  <link rel="stylesheet" href="/beforeafter/style.css">
+</head>
+<body>
+  <%- include('./crossFileElements/header') %>
+
+    <!-- Review Button -->
+    <div class="reviewGlobalBtn" onclick="window.open('https://g.page/r/CXFSUIZYbu8iEBM/review', '_blank')">
+      <img src="/pictures/logo-google.png" alt="Sivad Cleaning Services google review logo">
+      <p class="reviewText"></p>
+    </div>
+  
+  <main class="main phaseInElements animateUp">
+    <div class="beforeAfterHero">
+      <h1 class="heroTitle">Before & After Gallery</h1>
+      <p class="heroDescription">
+        Witness the transformative power of our professional cleaning services. 
+        Our before and after gallery showcases the remarkable difference we make in every space we clean.
+      </p>
+    </div>
+    
+    <div class="beforeAfterControls">
+      <div class="viewModeToggle">
+        <button class="modeBtn active" data-mode="comparison">
+          <i class="fas fa-exchange-alt"></i>
+          Comparison View
+        </button>
+        <button class="modeBtn" data-mode="grid">
+          <i class="fas fa-th"></i>
+          Grid View
+        </button>
+      </div>
+      
+    </div>
+    
+    <!-- Comparison View -->
+    <div class="comparisonView active">
+      <div class="comparisonContainer">
+        <div class="imageComparison" id="currentComparison">
+          <div class="beforeAfterSlider">
+            <img class="beforeImage" id="beforeImg" alt="Before cleaning">
+            <img class="afterImage" id="afterImg" alt="After cleaning">
+            <div class="sliderHandle">
+              <div class="sliderLine"></div>
+              <div class="sliderButton">
+                <i class="fas fa-arrows-alt-h"></i>
+              </div>
+            </div>
+          </div>
+          
+          <div class="imageLabels">
+            <span class="beforeLabel">BEFORE</span>
+            <span class="afterLabel">AFTER</span>
+          </div>
+        </div>
+        
+        <div class="navigationControls">
+          <button class="navBtn" id="prevBtn">
+            <i class="fas fa-chevron-left"></i>
+            Previous
+          </button>
+          
+          <div class="imageCounter">
+            <span id="currentIndex">1</span>
+            <span>/</span>
+            <span id="totalImages">0</span>
+          </div>
+          
+          <button class="navBtn" id="nextBtn">
+            Next
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+      
+      <div class="thumbnailGallery">
+        <div class="thumbnailContainer" id="thumbnailContainer">
+          <!-- Thumbnails will be dynamically loaded here -->
+        </div>
+      </div>
+    </div>
+    
+    <!-- Grid View -->
+    <div class="gridView">
+      <div class="gridContainer" id="gridContainer">
+        <!-- Grid items will be dynamically loaded here -->
+      </div>
+    </div>
+    
+
+  </main>
+
+    <!-- Modal for full-screen view -->
+    <div class="modal" id="imageModal">
+      <div class="modalContent">
+        <span class="closeModal">&times;</span>
+        <div class="modalImageContainer">
+          <img id="modalImage" alt="Full size view">
+        </div>
+      </div>
+    </div>
+  
+  <%- include('./crossFileElements/footer') %>
+  <%- include('./crossFileElements/chatbot') %>
+  
+  <script src="/crossFile.js"></script>
+  <script src="/beforeafter/script.js"></script>
+</body>
+</html>

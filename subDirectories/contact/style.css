@@ -1,0 +1,305 @@
+.main {
+  position: relative;
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 54px 0;
+}
+.article {
+  width: 70%;
+  color: var(--text-2);
+}
+.article h1 {
+  color: var(--text);
+  margin-bottom: 3.735%;
+  padding-bottom: 10px;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 32px;
+}
+.article .contactDescription {
+  margin-bottom: 3.735%;
+  text-align: justify;
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 30px;
+}
+.article .contactDescription a {
+  color: var(--link);
+  text-decoration: none;
+}
+.article h3 {
+  color: var(--text);
+  text-align: center;
+  font-size: 22px;
+  line-height: 26px;
+}
+.article h3 p {
+  font-weight: 500;
+}
+
+
+
+.contactForm {
+  position: relative;
+  text-align: center;
+  border-top: 2px solid #000;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+.contactForm * {
+  background-color: #fff;
+}
+
+.contactGrid {
+  width: 100%;
+  margin: 20px 0;
+  background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(1, 182, 113, 0.1);
+}
+
+.contactGrid table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.contactGrid table tr td {
+  height: 75px;
+}
+.contactGrid table tr td input, .contactGrid table tr td h2 {
+  width: 100%;
+  height: 100%;
+}
+
+.contactTitle td, .contactProfile td, .contactMessage td {
+  box-sizing: border-box; /* Include padding and borders in the element's total width */
+  width: 100%;
+  position: relative;
+}
+.contactTitle td {
+  position: relative;
+  width: 50%;
+  max-width: 50%;
+}
+.contactProfile td {
+  position: relative;
+  width: 33.33%;
+  max-width: 33.33%;
+}
+.contactMessage td {
+  position: relative;
+  width: 100%;
+}
+
+.contactLeftTitle {
+  border-right: 2px solid #000;
+  border-bottom: 1px dashed #000;
+}
+.contactRightTitle {
+  border-bottom: 1px dashed #000;
+}
+
+.contactForm input, .contactForm textarea {
+  text-align: center;
+}
+.contactForm input::placeholder, .contactForm textarea::placeholder {
+  text-align: center;
+}
+
+.contactName {
+  border-right: 2px solid #000;
+}
+.contactEmail {
+  border-right: 2px solid #000;
+}
+.contactPhone {
+  resize: none;
+}
+.contactMsg {
+  border-top: 1px dashed #000;
+  border-bottom: 1px dashed #000;
+}
+
+
+.contactForm .messageSubmit {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: repeat(2, 1fr);
+  height: 80px;
+  background-color: transparent;
+}
+
+.contactForm .messageSubmit #submitButton {
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 20px;
+  letter-spacing: 3px;
+  transition: all .3s ease;
+  &:hover {
+    background: var(--secondary);
+    color: var(--black);
+  }
+}
+
+.contactForm .messageSubmit .gridSpacing {
+  background-color: transparent;
+}
+
+.submitBtn {
+  background: linear-gradient(135deg, var(--primary) 0%, #00a261 100%);
+  color: white;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(1, 182, 113, 0.3);
+}
+
+.submitBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(1, 182, 113, 0.4);
+}
+
+/* #contactForm {
+  background: #fff;
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 5px;
+  padding: 20px;
+  box-shadow: 5px 5px 12.5px 5px rgba(0,0,0,0.75);
+}
+#contactForm .formContent .contactInputs {
+  width: 100%;
+  border-bottom: 2px solid #000;
+} */
+
+/* ---------- RESPONSIVENESS ---------- */
+@media screen and (max-width: 768px) {
+  .article {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .main {
+    padding: 20px 10px;
+  }
+  
+  .article {
+    width: 100%;
+    padding: 0 10px;
+  }
+  
+  .article h1 {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .article .contactDescription {
+    font-size: 15px;
+    line-height: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .contactGrid {
+    padding: 15px;
+    margin: 10px 0;
+  }
+  
+  .contactGrid table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .contactGrid table tr {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  
+  .contactGrid table tr td {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    padding: 5px 0;
+    border: none !important;
+  }
+  
+  .contactLeftTitle, .contactRightTitle {
+    border: none !important;
+    background: var(--primary);
+    color: white;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 5px 0;
+  }
+
+  .contactLeftTitle {
+    display: none;
+  }
+  
+  .contactLeftTitle h2, .contactRightTitle h2 {
+    font-size: 16px;
+    margin: 0;
+  }
+  
+  .contactName, .contactEmail, .contactPhone, .contactMsg {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+  }
+  
+  .contactMsg {
+    min-height: 100px;
+    resize: vertical;
+  }
+  
+  .contactForm .messageSubmit {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: transparent;
+    margin-top: 20px;
+  }
+  
+  .contactForm .messageSubmit #submitButton {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    letter-spacing: 1px;
+    border-radius: 8px;
+  }
+  
+  .contactForm .messageSubmit #submitButton:hover {
+    letter-spacing: 2px;
+  }
+}
+.contactName, .contactEmail, .contactPhone, .contactMsg {
+  padding: 15px 20px;
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  background: #fff;
+}
+
+.contactName:focus, .contactEmail:focus, .contactPhone:focus, .contactMsg:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(1, 182, 113, 0.1);
+  outline: none;
+}

@@ -1,0 +1,130 @@
+.main {
+  position: relative;
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 54px 0;
+}
+
+.main .galleryTitle {
+  color: var(--text);
+  margin-bottom: 3.735%;
+  font-weight: 600;
+  margin: 0;
+  margin-bottom: 10px;
+}
+.main .galleryDescription {
+  color: var(--text-2);
+  padding: 0 0 27px 0;
+  text-align: justify;
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 30px;
+}
+.main .galleryDescription a {
+  color: var(--link);
+  text-decoration: none;
+}
+.galleryTracks {
+  width: 100%;
+  -webkit-mask: linear-gradient(
+    90deg,
+    transparent,
+    white 5%,
+    white 95%,
+    transparent
+  );
+  mask: linear-gradient(90deg, transparent, white 5%, white 95%, transparent);
+  padding: 27px 0;
+  overflow: hidden;
+}
+.galleryTracks .track {
+  width: max-content;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 3.735%;
+  list-style: none;
+  animation: 45s trackSlide infinite linear;
+  & ~ .track {  animation: 45s trackSlide infinite linear reverse;  }
+  & img {
+    height: 100%;
+    border-radius: 7.5px;
+  }
+  &:hover {  animation-play-state: paused;  }
+}
+.galleryTracks .track .trackItems {
+  height: 100%;
+  border-radius: 15px;
+}
+.galleryTracks .track .trackItems img {
+  height: 100%;
+  border-radius: 15px;
+}
+.galleryModals dialog {
+  width: 100%;
+  height: 100%;
+  margin: auto;
+  background: transparent;
+  &::backdrop {  background: rgba(0 0 0 / 0.5);  }
+  user-select: none;
+}
+.galleryModals dialog[open] {
+  animation: modalOpen 1s cubic-bezier(0.19, 1.25, 0.22, 1);
+  &::backdrop {  animation: fadeIn 1s cubic-bezier(0.19, 1.25, 0.22, 1);  }
+}
+.galleryModals dialog[closing] {
+  animation: modalClose .5s cubic-bezier(0.1, 0.5, 0.1, 0.5);
+  &::backdrop {  animation: fadeOut .5s cubic-bezier(0.1, 0.5, 0.1, 0.5);  }
+}
+@keyframes modalOpen {
+  0% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes modalClose {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.25);
+  }
+}
+.galleryModals dialog .modalImgDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.galleryModals dialog .modalImgDiv img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border: 5px solid var(--black);
+  border-radius: 20px;
+  padding: 2px;
+  background: #fff;
+}
+
+@keyframes trackSlide {
+  to {  transform: translateX(-50%);  }
+}
+
+
+/* mobile responsiveness */
+@media screen and (max-width: 1100px) {
+  .main {
+    width: 95% !important;
+    margin: 0 auto;
+  }
+}
